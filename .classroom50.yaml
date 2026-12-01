@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "144-web-dev-i"
+assignment: "tutorial-6-notes"
+owner:
+  username: "gtama-e"
+  id: 320710023
+  accepted_at: "2026-12-01T15:30:29Z"
+source:
+  owner: "144Fa26"
+  owner_id: 299228787
+  repo: "tutorial6notes"
+  branch: "main"
